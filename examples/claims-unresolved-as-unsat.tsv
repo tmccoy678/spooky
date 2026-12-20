@@ -1,0 +1,4 @@
+# spooky-schema: 1
+claim_id	model	scope	relation	evidence	result	transition	residual	resource	obligations	consequence
+bad-unresolved	ternary_propagator	instance	forced_move	analyzer_trace	UNSAT	forced_move	remaining_non_singleton_domains	-	semantic_verdict	-
+

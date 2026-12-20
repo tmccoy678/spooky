@@ -1,0 +1,3 @@
+CARRIER	sum=4	gap=18
+FRAME	forward=false
+DECODE	a=-7	b=11

@@ -1,0 +1,8 @@
+# spooky-schema: 1
+kind	proposition	record_id	status	aliases	refs
+socket	sha256:beta	desk-L-beta	expired	lean/Outside/L_beta.lean	-
+checked	sha256:beta	verdict-beta	proved	OG.Sbeta	-
+credit	sha256:beta	credit-beta	credited	Contributor-A	verdict-beta
+pointer	sha256:beta	pointer-beta	published	https://example.invalid/beta	verdict-beta
+frontier	sha256:beta	frontier-beta	proved	Beta-card	verdict-beta
+

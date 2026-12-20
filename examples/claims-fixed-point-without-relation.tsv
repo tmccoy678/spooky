@@ -1,0 +1,4 @@
+# spooky-schema: 1
+claim_id	model	scope	relation	evidence	result	transition	residual	resource	obligations	consequence
+bad-fixed	binary_network	bounded_family	path_revision	checked_proof	FIXED_POINT	-	closed_network	-	terminal_for_transition	-
+

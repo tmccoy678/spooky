@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use Spooky, please cite this software."
+title: "Spooky: A typed proposition-record reconciliation instrument"
+type: software
+authors:
+  - family-names: "Westfall-McCoy"
+    given-names: "Taylor"
+  - name: "Blu"
+version: 0.1.0
+date-released: 2026-12-20
+license: Apache-2.0
+repository-code: "https://github.com/tmccoy678/spooky"
+keywords:
+  - formal methods
+  - theorem provenance
+  - computational complexity
+  - reproducibility
+  - research integrity
+

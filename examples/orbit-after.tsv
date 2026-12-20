@@ -1,0 +1,8 @@
+# spooky-schema: 1
+kind	proposition	record_id	status	aliases	refs
+socket	sha256:orbit	desk-orbit	expired	L_orbit.lean	-
+checked	sha256:orbit	verdict-orbit	proved	OG.Sorbit	-
+credit	sha256:orbit	credit-orbit	credited	Contributor-A	verdict-orbit
+pointer	sha256:orbit	pointer-orbit	published	https://example.invalid/orbit	verdict-orbit
+frontier	sha256:orbit	frontier-orbit	proved	Orbit-card	verdict-orbit
+

@@ -1,0 +1,4 @@
+# spooky-schema: 1
+kind	proposition	record_id	status	aliases	refs
+socket	sha256:gamma	desk-L-gamma	proved	lean/Outside/L_gamma.lean	-
+

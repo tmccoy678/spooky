@@ -1,0 +1,4 @@
+# spooky-schema: 1
+claim_id	model	scope	relation	evidence	result	transition	residual	resource	obligations	consequence
+bad-poly	uniform_tm	all_encoded_inputs	semantic_membership	checked_proof	POLYNOMIAL_TIME	-	-	-	uniform_decider,correctness,polynomial_bound	class_consequence_at_theorem_edge
+

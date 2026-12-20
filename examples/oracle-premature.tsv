@@ -1,0 +1,4 @@
+# spooky-schema: 1
+question_id	candidates	carrier	frame	selector	verifier	named_state
+q-premature	2	preserved	missing	missing	missing	state-guessed
+

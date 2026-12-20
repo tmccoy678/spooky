@@ -1,0 +1,9 @@
+# spooky-schema: 1
+# One proposition, several independently typed records.
+kind	proposition	record_id	status	aliases	refs
+socket	sha256:alpha	desk-L-example	materialized	lean/Outside/L_example.lean	-
+checked	sha256:alpha	verdict-001	proved	OG.Sexample	-
+credit	sha256:alpha	credit-001	credited	Contributor-A	verdict-001
+pointer	sha256:alpha	pointer-001	published	https://example.invalid/proof	verdict-001
+frontier	sha256:alpha	card-001	none_checked	Example-card	-
+

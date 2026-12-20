@@ -1,0 +1,10 @@
+# spooky-schema: 1
+claim_id	model	scope	relation	evidence	result	transition	residual	resource	obligations	consequence
+sat-one	finite_cnf	instance	satisfies_formula	witness	SAT	-	-	-	semantic_verdict	-
+unresolved-one	ternary_propagator	instance	forced_move	analyzer_trace	UNRESOLVED	forced_move	remaining_non_singleton_domains	-	analyzer_exhausted	-
+fixed-one	binary_network	bounded_family	path_revision	checked_proof	FIXED_POINT	path_revision	closed_network	-	terminal_for_transition	-
+undecidable-one	turing_machine	universal	total_correct_halting_decider	metatheorem	UNDECIDABLE	-	partial_questions_remain	-	no_total_decider	-
+np-complete-one	finite_language	all_encoded_inputs	poly_many_one	metatheorem	NP_COMPLETE	-	-	-	membership_np,all_np_reduce	-
+poly-one	uniform_tm	all_encoded_inputs	semantic_membership	checked_proof	POLYNOMIAL_TIME	-	-	poly_encoded_length	uniform_decider,correctness,polynomial_bound	class_consequence_at_theorem_edge
+conditional-one	lean_kernel	universal	A_implies_B	checked_proof	CONDITIONAL	-	antecedent_inhabitation	-	antecedent,implication	B
+

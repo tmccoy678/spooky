@@ -1,0 +1,4 @@
+# spooky-schema: 1
+question_id	candidates	carrier	frame	selector	verifier	named_state
+q-answer	2	preserved	supplied	lawful	passed	state-right
+
