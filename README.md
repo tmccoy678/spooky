@@ -47,19 +47,22 @@ candidate body, demands the frame that resolves its symmetry, demands a lawful
 selector for the declared question, and permits a named answer only after an
 exact verifier passes. See [`ORACLE.md`](ORACLE.md).
 
-## Three layers
+## Four layers
 
 1. **Record audit:** sockets, checked results, assemblies, held results,
    pointers, credits, and frontiers remain different types.
-2. **Claim grammar:** model, quantifiers, relation, evidence, result,
+2. **Public assertions:** prose scope and result words cannot outrun the cited
+   records. See [`ASSERTIONS.md`](ASSERTIONS.md).
+3. **Claim grammar:** model, quantifiers, relation, evidence, result,
    residual/resource, and theorem-edge consequence remain different fields.
-3. **Oracle interface:** preserved carrier + sufficient frame + lawful selector
+4. **Oracle interface:** preserved carrier + sufficient frame + lawful selector
    + exact verifier permits one named state.
 
 The practical preflight is:
 
 ```bash
 spooky audit records.tsv
+spooky assertions assertions.tsv
 spooky claims claims.tsv
 spooky oracle questions.tsv
 ```

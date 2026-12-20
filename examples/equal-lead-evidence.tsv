@@ -1,0 +1,3 @@
+# spooky-schema: 1
+assertion_id	kind	claimed_scope	evidence_scope	claimed_status	evidence_status	certified	evidence_ids
+equal-lead-barriers	support	program	record	checked	leased	false	og-d81640a86608,og-2d9a81799755,og-128fe813f570,og-0304776634ef

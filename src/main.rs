@@ -3,6 +3,7 @@ use std::env;
 use std::fs;
 use std::process::ExitCode;
 
+mod assertions;
 mod claims;
 mod oracle;
 mod schema;
@@ -260,6 +261,7 @@ fn run() -> Result<bool, String> {
             "Spooky: typed proposition-record reconciliation\n\n",
             "USAGE:\n",
             "  spooky audit <records.tsv>\n",
+            "  spooky assertions <assertions.tsv>\n",
             "  spooky claims <claims.tsv>\n",
             "  spooky oracle <questions.tsv>\n",
             "  spooky pair <a> <b>\n\n",
@@ -284,10 +286,15 @@ fn run() -> Result<bool, String> {
         print!("{}", oracle::pair(a, b));
         return Ok(false);
     }
-    if args.len() != 3 || !matches!(args[1].as_str(), "audit" | "claims" | "oracle") {
+    if args.len() != 3
+        || !matches!(
+            args[1].as_str(),
+            "audit" | "assertions" | "claims" | "oracle"
+        )
+    {
         return Err(concat!(
-            "usage: spooky audit <records.tsv> | spooky claims <claims.tsv> | ",
-            "spooky oracle <questions.tsv> | spooky pair <a> <b>"
+            "usage: spooky audit <records.tsv> | spooky assertions <assertions.tsv> | ",
+            "spooky claims <claims.tsv> | spooky oracle <questions.tsv> | spooky pair <a> <b>"
         )
         .into());
     }
@@ -296,6 +303,11 @@ fn run() -> Result<bool, String> {
     if args[1] == "claims" {
         print!("{}", claims::audit(&input)?);
         return Ok(false);
+    }
+    if args[1] == "assertions" {
+        let (output, pinned) = assertions::audit(&input)?;
+        print!("{output}");
+        return Ok(pinned);
     }
     if args[1] == "oracle" {
         let (output, pinned) = oracle::audit(&input)?;

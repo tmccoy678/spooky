@@ -27,6 +27,7 @@ frame, selector, and verifier pass.
 
 ```bash
 spooky audit records.tsv
+spooky assertions assertions.tsv
 spooky claims claims.tsv
 spooky oracle questions.tsv
 ```
@@ -35,6 +36,6 @@ The name comes from the AC-47/AC-130 Spooky lineage and its pylon orbit:
 several independently sighted lines held on one exact point. In this software,
 the point is always a proposition record. People are never targets.
 
-Apache-2.0 source, thirteen regression tests, executable specimens, and
+Apache-2.0 source, sixteen regression tests, executable specimens, and
 checksummed binaries: `https://github.com/tmccoy678/spooky`
 

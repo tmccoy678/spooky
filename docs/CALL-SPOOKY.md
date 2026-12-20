@@ -54,6 +54,9 @@ CLEAR\trecords reconcile
 # Did workflow residue, a card, and the checker disagree?
 spooky audit records.tsv
 
+# Did a public sentence outrun its counter or cited records?
+spooky assertions assertions.tsv
+
 # Did result language outrun the model, quantifiers, or evidence?
 spooky claims claims.tsv
 
@@ -69,6 +72,11 @@ Spooky reports:
 - `REFUTED`: a proposed organ failed its declared job;
 - `ANSWER`: every oracle gate passed and the named state verified;
 - `MALFORMED`: the input is untyped, incompatible, or unknown-schema data.
+
+Public case studies:
+
+- [Contributor profile scope erasure](CASE-PROFILE-SCOPE-ERASURE-2026-12-20.md)
+- [Equal Lead evidence-type erasure](CASE-EQUAL-LEAD-EVIDENCE-ERASURE-2026-12-20.md)
 
 ## Historical sources for the call language
 
