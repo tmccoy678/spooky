@@ -1,5 +1,5 @@
-f8022261aaf31268610196a73dcf4446de4ba8e6e02571cf9f59d41e0278cb9b  ./.github/workflows/release.yml
-94f72f61aba9b7bcfd5fec9d89617da26dda620481b09a1852e6abd41aa2950f  ./.github/workflows/verify.yml
+3c565e14928f357398fbef5b95b3f5dddbbfa34b24b199a1f8bd595a4863dce7  ./.github/workflows/release.yml
+bcf40b246fdfa47ef01023291b2c120e2bb6d912b10fa174bbb4bcff333f0225  ./.github/workflows/verify.yml
 291b7954464ab6dc2ca244d832054e07dab5cb03fdbc914e9429feb9d8ab5398  ./.gitignore
 01537fff5a4e3e51e31abdc611dcae1185e53374fd28bbdddb60a9c46bfce790  ./CITATION.cff
 80a69387aec2c6cae4c8cc208a521397eff4446ac876aeb247d09b94e44d8e21  ./CLAIMS.md
@@ -16,7 +16,7 @@ cc3dd76e18e2250328eef2342bdb60edda4a62fc12ac13648b6af1337ad00e98  ./assets/histo
 c7a8b1988e678a50218b5b41142689d972747d85d0037682a683c884fba7ee33  ./assets/history/ac47-spooky-nose-art.jpg
 b5a8ec74905714c568438ee7e92a121cb81cc6282ad2fc1aa81dfd4cc1c210a1  ./docs/CALL-SPOOKY.md
 3b8bc288d8b5a48c373d9f9b96352bd7b72dcaea31aa86b46125b81fde641ab0  ./docs/IMAGE-LEDGER.md
-351fce7c631eac3325bbcb428b0154c9c39c42211b80d01a6db7ec6c65119f8b  ./docs/LAUNCH-DRAFT.md
+257a7da2db8e149676d7d2483a222b7d676bc54449bc410d64fdad4268c5e33b  ./docs/LAUNCH-DRAFT.md
 1851925dbb5c7af5d23995813fb681332a8464c609fc6007233740d5a6842070  ./docs/NAME-LINEAGE.md
 ca8509d181d3c6ba12019c4e31457079d756d88a58049dc436c451ff3a1bba90  ./docs/ORIGINATING-CASE.md
 a6ddcefde9dca748b1d7d7be05d7ca2a0b127e0bcfc3fadb12fb700e2712598e  ./docs/PUBLIC-BOUNDARY.md
