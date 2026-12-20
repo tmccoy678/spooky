@@ -1,4 +1,4 @@
-3c565e14928f357398fbef5b95b3f5dddbbfa34b24b199a1f8bd595a4863dce7  ./.github/workflows/release.yml
+40ad485ee52ac22656d2166835d901749ffd8810131e87f25bfb3be31a6663ba  ./.github/workflows/release.yml
 bcf40b246fdfa47ef01023291b2c120e2bb6d912b10fa174bbb4bcff333f0225  ./.github/workflows/verify.yml
 291b7954464ab6dc2ca244d832054e07dab5cb03fdbc914e9429feb9d8ab5398  ./.gitignore
 01537fff5a4e3e51e31abdc611dcae1185e53374fd28bbdddb60a9c46bfce790  ./CITATION.cff
